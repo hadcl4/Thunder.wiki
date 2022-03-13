@@ -22,7 +22,7 @@ This page will list games included in Thunder's setup scripts.
 <h6>Overclocked?: Yes, 1.8Ghz CPU and 550Mhz GPU</h6>
 <h6>Performance: Game itself doesn't work</h6>
 <h6>Setup Needed: Yes, unless you want to grab the ROMs yourself</h6>
-<h6>Platform: Steam (Box64)</h6>
+<h6>Platform: Steam (Box64), Mednafen</h6>
 <h6>Additional Notes: The game itself doesn't work, however you can easily grab the ROMs to play in Mednafen</h6>
 
 <h3>Godot Game Engine</h3>
