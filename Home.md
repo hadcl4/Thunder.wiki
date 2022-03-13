@@ -21,3 +21,10 @@ This page will list games included in Thunder's setup scripts.
 <h6>Performance: Game itself doesn't work</h6>
 <h6>Setup Needed: Yes, unless you want to grab the ROMs yourself</h6>
 <h6>Additional Notes: The game itself doesn't work, however you can easily grab the ROMs to play in Mednafen</h6>
+
+<h3>Godot Game Engine</h3>
+<h6>Tested On: Raspberry Pi 4B 8GB</h6>
+<h6>Overclocked? Yes, 1.8Ghz CPU and 550Mhz GPU</h6>
+<h6>Performance: OpenGL 2.1 works, not 3.x though</h6>
+<h6>Setup Needed: No</h6>
+<h6>Additional Notes: You must use OpenGL 2.1 for Godot to work.</h6>
