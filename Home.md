@@ -6,7 +6,7 @@ This page will list games included in Thunder's setup scripts.
 <h6>Overclocked?: Yes, 1.8Ghz CPU and 550Mhz GPU</h6>
 <h6>Performance: 60FPS almost always</h6>
 <h6>Setup Needed: Currently, No</h6>
-<h6>Platform: Steam (Box86)</h6>
+<h6>Platform(s): Steam (Box86)</h6>
 <h6>Additional Notes: None</h6>
 
 <h3>Shovel Knight Games</h3>
@@ -14,7 +14,7 @@ This page will list games included in Thunder's setup scripts.
 <h6>Overclocked?: Yes, 1.8Ghz CPU and 550Mhz GPU</h6>
 <h6>Performance: Laggy without Configuration</h6>
 <h6>Setup Needed: For full speed, yes</h6>
-<h6>Platform: Steam (Box86 or Box64), GOG (Box86 or Box64)</h6>
+<h6>Platform(s): Steam (Box86 or Box64), GOG (Box86 or Box64)</h6>
 <h6>Additional Notes: Currently there are only setup scripts for 2 Shovel Knight games: Shovel of Hope and Showdown</h6>
 
 <h3>Sega Genesis+Mega Drive Classics</h3>
@@ -22,7 +22,7 @@ This page will list games included in Thunder's setup scripts.
 <h6>Overclocked?: Yes, 1.8Ghz CPU and 550Mhz GPU</h6>
 <h6>Performance: Game itself doesn't work</h6>
 <h6>Setup Needed: Yes, unless you want to grab the ROMs yourself</h6>
-<h6>Platform: Steam (Box64), Mednafen</h6>
+<h6>Platform(s): Steam (Box64), Mednafen</h6>
 <h6>Additional Notes: The game itself doesn't work, however you can easily grab the ROMs to play in Mednafen</h6>
 
 <h3>Godot Game Engine</h3>
@@ -30,7 +30,7 @@ This page will list games included in Thunder's setup scripts.
 <h6>Overclocked?: Yes, 1.8Ghz CPU and 550Mhz GPU</h6>
 <h6>Performance: OpenGL 2.1 works, not 3.x though</h6>
 <h6>Setup Needed: No</h6>
-<h6>Platform: Steam (Box86 or Box64), native ARM Linux, x86/64 Linux</h6>
+<h6>Platform(s): Steam (Box86 or Box64), native ARM Linux, x86/64 Linux</h6>
 <h6>Additional Notes: You must use OpenGL 2.1 for Godot to work.</h6>
 
 <h3>Teeworlds</h3>
@@ -38,5 +38,5 @@ This page will list games included in Thunder's setup scripts.
 <h6>Overclocked?: Yes for the Pi4, 1.8Ghz CPU and 550Mhz GPU, no for the Pi3</h6>
 <h6>Performance: Lots of frame skipping on Pi4, but very playable, unplayable on Pi3</h6>
 <h6>Setup Needed: No</h6>
-<h6>Platform: Steam (Box86), native ARM Linux, x86/64 Linux</h6>
+<h6>Platform(s): Steam (Box86), native ARM Linux, x86/64 Linux</h6>
 <h6>Additional Notes: Game is available both through <code>apt</code> and Steam</h6>
