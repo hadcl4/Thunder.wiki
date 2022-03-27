@@ -14,4 +14,4 @@
 
 - OS Tested On: TwisterOS Armbian
 - Overclocked: No
-- Emulators Working?: Mednafen, Dolphin, melonDS, PPSSPP
+- Emulators Working?: Yes
