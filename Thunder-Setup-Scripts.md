@@ -10,10 +10,10 @@ This page will list games included in Thunder's setup scripts.
 <h6>Additional Notes: None</h6>
 
 <h3>Shovel Knight Games</h3>
-<h6>Tested On: Raspberry Pi 4B 8GB</h6>
-<h6>Overclocked?: Yes, 1.8Ghz CPU and 550Mhz GPU</h6>
-<h6>Performance: Laggy without Configuration</h6>
-<h6>Setup Needed: For full speed, yes</h6>
+<h6>Tested On: Raspberry Pi 4B 8GB, RockPi 4B+ 4GB</h6>
+<h6>Overclocked?: Yes, 1.8Ghz CPU and 550Mhz GPU, no for the RockPi</h6>
+<h6>Performance: Laggy without Configuration on Raspberry Pi 4, full speed out of the box on RockPi 4B+</h6>
+<h6>Setup Needed: For full speed, yes on Raspberry Pi 4, no on RockPi</h6>
 <h6>Platform(s): Steam (Box86 or Box64), GOG (Box86 or Box64)</h6>
 <h6>Additional Notes: Currently there are only setup scripts for 2 Shovel Knight games: Shovel of Hope and Showdown</h6>
 
