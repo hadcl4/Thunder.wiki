@@ -40,3 +40,11 @@ This page will list games included in Thunder's setup scripts.
 <h6>Setup Needed: No</h6>
 <h6>Platform(s): Steam (Box86), native ARM Linux, x86/64 Linux</h6>
 <h6>Additional Notes: Game is available both through <code>apt</code> and Steam</h6>
+
+<h3>Flatpak</h3>
+<h6>Tested On: RockPi 4B+ 4GB</h6>
+<h6>Overclocked?: No</h6>
+<h6>Performance: Just a CLI tool, so runs perfectly</h6>
+<h6>Setup Needed: Technically no, as it can easily be installed manually as well</h6>
+<h6>Platform(s): Native ARM Linux</h6>
+<h6>Additional Notes: None</h6>
