@@ -48,3 +48,11 @@ This page will list games included in Thunder's setup scripts.
 <h6>Setup Needed: Technically no, as it can easily be installed manually as well</h6>
 <h6>Platform(s): Native ARM Linux</h6>
 <h6>Additional Notes: None</h6>
+
+<h3>Play!</h3>
+<h6>Tested On: Raspberry Pi 4B 8GB</h6>
+<h6>Overclocked?: Yes, 1.8Ghz CPU and 550Mhz GPU</h6>
+<h6>Performance: Only tried one game in it so far, 1 to 30-ish FPS</h6>
+<h6>Setup Needed: No</h6>
+<h6>Platform(s): Native ARM Linux</h6>
+<h6>Additional Notes: Play! is an open-source PlayStation 2 emulator</h6>
