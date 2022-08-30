@@ -18,11 +18,12 @@ thunder-cli --run </full/path/to/file>
 ```
 
 ### GUI
-Select "Games" on the menu bar. Under here there are three options:
+Select "Games" on the menu bar. Under here there are four options:
 
 - Run Cartridge
 - Insert Cartridge
 - Eject Cartridge
+- Cartridge Config
 
 To start off we need to select "Insert Cartridge". When we select this, a Tk file selection window will appear. Navigate to the `.thunder` file you wish to use.
 
@@ -33,3 +34,5 @@ After you've selected a file, click Games->Run Cartridge. A window should appear
 You can simply click "Run Game..." to begin playing.
 
 Once you're done, you can select Games->Eject Cartridge to "eject" the cartridge.
+
+If you want to set a specific folder as a folder specifically for cartridges, select Games->Cartridge Config and type in the full path to the folder. Then click "Change Path". If you want to have the cartridge select screen to default to the home folder, select "Use Default". Once you click one of these, the window will close, and your changes will be saved to a file in the folder `.thunder` called `cart.config`.
