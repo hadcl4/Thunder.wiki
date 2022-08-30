@@ -10,6 +10,9 @@ ID=/home/pi/Games/supermario.nes
 CV=/home/pi/Pictures/supermario.png
 RN=mednafen
 ```
+
+> The name "Super Mario Bros." is only used on this page to show an example of what a cartridge would look like. "Super Mario Bros." belongs to Nintendo. Hadcl4 is NOT affiliated with Nintendo in any way.
+
 A virtual cartridge uses the file extension `.thunder`. These files can either be used through `thunder-cli` or the GUI.
 
 ### CLI
