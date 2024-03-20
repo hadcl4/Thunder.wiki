@@ -1,1 +1,1 @@
-<h6>Thunder, by Hadcl4, 2022</h6>
+<h6>Thunder, by Hadcl4, 2022-2024</h6>
